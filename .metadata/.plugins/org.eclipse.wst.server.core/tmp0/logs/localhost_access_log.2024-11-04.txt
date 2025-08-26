@@ -1,0 +1,7 @@
+127.0.0.1 - - [04/Nov/2024:15:41:37 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [04/Nov/2024:15:41:38 +0530] "GET /Job_portal_Project/ HTTP/1.1" 200 6754
+0:0:0:0:0:0:0:1 - - [04/Nov/2024:15:41:38 +0530] "GET /Job_portal_Project/all_components/style.css HTTP/1.1" 200 239
+0:0:0:0:0:0:0:1 - - [04/Nov/2024:15:41:38 +0530] "GET /Job_portal_Project/img2/jo2.jpg HTTP/1.1" 200 50896
+0:0:0:0:0:0:0:1 - - [04/Nov/2024:15:41:38 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+127.0.0.1 - - [04/Nov/2024:15:42:58 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [04/Nov/2024:15:43:01 +0530] "GET /MVCAnnotationApplication/ HTTP/1.1" 404 682

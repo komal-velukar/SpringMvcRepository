@@ -1,0 +1,4 @@
+127.0.0.1 - - [23/Mar/2025:09:48:24 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [23/Mar/2025:09:48:26 +0530] "GET /Job_portal_Project/ HTTP/1.1" 200 6754
+0:0:0:0:0:0:0:1 - - [23/Mar/2025:09:48:26 +0530] "GET /Job_portal_Project/all_components/style.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [23/Mar/2025:09:48:26 +0530] "GET /Job_portal_Project/img2/jo2.jpg HTTP/1.1" 304 -

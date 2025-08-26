@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;MVCSimpleApplication&apos;" deleteContents="false" description="Delete resource &apos;MVCSimpleApplication&apos;" element1="/MVCSimpleApplication" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1708428899844"/>
+</session>

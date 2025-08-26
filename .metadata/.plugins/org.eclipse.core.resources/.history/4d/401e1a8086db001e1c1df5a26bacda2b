@@ -1,0 +1,51 @@
+<%@ page import = "java.util.List" %>
+<%@ page import = "com.soft.model.UserModel" %>
+<%@ page language="java" contentType="text/html; charset=ISO-8859-1"
+    pageEncoding="ISO-8859-1"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+<%
+   List<UserModel> userList = (List)request.getAttribute("UserList");
+
+%>
+
+<h1>Dashboard</h1>
+<table border="3px solid black;" height="70" width="600">
+
+
+
+
+
+
+<tr>
+<th>Id</th>
+<th>Name</th>
+<th>Email</th>
+<th>address</th>
+<th>Phone</th>
+<th>Opertions</th>
+</tr>
+
+<% for(UserModel user : userList){ %>
+<tr>
+<td><%= user.getuId() %></td>
+<td><%= user.getName() %></td>
+<td><%= user.getEmail() %></td>
+<td><%= user.getAddress() %></td>
+<td><%= user.getPhno() %> </td>
+
+<td>
+<a href=""><button>Edit</button></a>
+<a href="deleteById?userId=<%= user.getuId() %>"><button>Delete</button></a>
+</td>
+
+<%} %>
+</table>
+</body>
+</html>
+

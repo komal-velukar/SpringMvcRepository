@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns = "http://www.springframework.org/schema/beans"
+ xmlns:xsi = "http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation = "http://www.springframework.org/schema/beans
+ http://www.springframework.org/schema/beans/spring-beans-3.0.xsd
+ http://www.springframework.org/schema/context 
+ http://www.springframework.org/schema/context/spring-context.xsd">
+ 
+ 
+
+
+<bean id="wc" class="com.soft.Controller.WelcomeController"></bean>
+<bean id="wc2" class="com.soft.Controller.WelcomeController2"></bean>
+<bean id="wc3" class="com.soft.Controller.WelcomeController3"></bean>
+<bean id="wc4" class="com.soft.Controller.WelcomeController4"></bean>
+<bean id="url" 
+class="org.springframework.web.servlet.handler.SimpleUrlHandlerMapping">
+    <property name="mappings">
+        <props>
+            <prop key="/welcome">wc</prop>
+            <prop key="/welcome2">wc2</prop>
+            <prop key="/welcome3">wc3</prop>
+            <prop key="/welcome4">wc4</prop>
+            
+        </props>
+    </property>
+</bean>
+
+<bean id="vr" 
+class="org.springframework.web.servlet.view.InternalResourceViewResolver">
+    <property name="prefix" value="/WEB-INF/jsp/" ></property>
+        <property name="suffix" value=".jsp" ></property>
+    </bean>
+    
+     </beans>
+
+

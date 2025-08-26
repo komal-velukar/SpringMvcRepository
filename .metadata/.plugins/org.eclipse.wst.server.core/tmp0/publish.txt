@@ -1,0 +1,5 @@
+#Tomcat publish data
+#Sun Mar 23 09:48:17 IST 2025
+org.eclipse.jst.j2ee.server\:/binary\:C\:\\Users\\Lenovo\\.m2\\repository\\org\\springframework\\spring-web\\4.3.7.RELEASE\\spring-web-4.3.7.RELEASE.jar=WEB-INF/lib/spring-web-4.3.7.RELEASE.jar
+org.eclipse.jst.j2ee.server\:/binary\:C\:\\Users\\Lenovo\\.m2\\repository\\org\\springframework\\spring-web\\5.3.24\\spring-web-5.3.24.jar=WEB-INF/lib/spring-web-5.3.24.jar
+org.eclipse.jst.j2ee.server\:SpringMVC_Hibernate_App=WEB-INF/lib/SpringMVC_Hibernate_App-0.0.1-SNAPSHOT.jar
